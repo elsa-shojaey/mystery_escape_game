@@ -46,7 +46,6 @@ def play_room():
 
         else:
             print()
-            print("Game over!")
             print("Please enter 1, 2, or 3.")
 
 
