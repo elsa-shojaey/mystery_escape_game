@@ -11,9 +11,9 @@ The player wakes up in a locked room and needs to find a key to open the door an
 - Find a key and escape
 
 ## How to Run
-run the main file:
+run the starter file:
 ```bash
-python main.py
+python starter.py
 ```
 
 ## Screenshots
