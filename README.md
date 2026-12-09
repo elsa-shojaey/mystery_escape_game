@@ -16,3 +16,10 @@ run the main file:
 python main.py
 ```
 
+## Screenshots
+![mystery_escape_game_screenshot](screenshots\screenshot.png)
+
+## Contributors
+[elsa shojaey](https://github.com/elsa-shojaey)
+
+
