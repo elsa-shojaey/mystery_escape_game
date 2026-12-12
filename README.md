@@ -12,8 +12,7 @@ The player wakes up in a locked room and needs to find a key to open the door an
 
 ## How to Run
 run the starter file:
-```bash
-python starter.py
+```bashpython starter.py
 ```
 
 ## Screenshots
