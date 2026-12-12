@@ -22,3 +22,9 @@ run the starter file:
 [elsa shojaey](https://github.com/elsa-shojaey)
 
 
+## Version 1.1.0
+New Feature: Score System
+- A score system was added to the game.
+- Get 20 points for finding the key.
+- Get 50 points for escaping.
+- See your final score at the end of the game.
