@@ -11,9 +11,15 @@ The player wakes up in a locked room and needs to find a key to open the door an
 - Find a key and escape
 
 ## How to Run
-run the starter file:
-```bashpython starter.py
-```
+
+1. Make sure Python 3 is installed on your computer.
+2. Download or clone this repository.
+3. Open the project folder in a terminal.
+4. Run the game using:
+
+python starter.py
+
+5. Follow the on-screen instructions to play.
 
 ## Screenshots
 ![mystery_escape_game_screenshot](screenshots\screenshot.png)
